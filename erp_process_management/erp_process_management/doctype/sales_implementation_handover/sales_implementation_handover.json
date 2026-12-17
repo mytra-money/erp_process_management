@@ -1,0 +1,449 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-12-17 16:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "overview_tab",
+  "project_title",
+  "customer",
+  "sales_owner",
+  "implementation_owner",
+  "additional_team_members",
+  "column_break_clup",
+  "naming_series",
+  "status",
+  "deal_won_date",
+  "handover_date",
+  "handover_tat_days",
+  "project",
+  "linked_sales_section",
+  "opportunity",
+  "column_break_t9sc",
+  "sales_order",
+  "commercials_scope_tab",
+  "business_commercial_section",
+  "contract_value",
+  "contract_start_date",
+  "contract_end_date",
+  "column_break_mk6w",
+  "promised_go_live_date",
+  "signed_contract",
+  "proposal_document",
+  "scope_section",
+  "business_context_and_win_reasons",
+  "scope_of_work",
+  "special_commitments_discounts",
+  "key_milestones_and_urgency",
+  "stakeholders_risks_tab",
+  "stakeholders",
+  "risks_and_red_flags",
+  "sales_process_notes",
+  "signoff_tab",
+  "handover_meeting_date",
+  "signoff_cols_section",
+  "sales_signoff_by",
+  "sales_signoff_date",
+  "column_break_jj68",
+  "implementation_signoff_by",
+  "implementation_signoff_date",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "overview_tab",
+   "fieldtype": "Tab Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "project_title",
+   "fieldtype": "Data",
+   "label": "Project / Engagement Title",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "sales_owner",
+   "fieldtype": "Link",
+   "label": "Sales Owner",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "implementation_owner",
+   "fieldtype": "Link",
+   "label": "Implementation Owner",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "additional_team_members",
+   "fieldtype": "Small Text",
+   "label": "Other Team Members"
+  },
+  {
+   "fieldname": "column_break_clup",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "SIH-.YYYY.-.#####",
+   "default": "SIH-.YYYY.-.#####"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nHandover Submitted\nAcknowledged by Implementation\nIn Progress\nClosed",
+   "default": "Draft",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "deal_won_date",
+   "fieldtype": "Date",
+   "label": "Deal Won Date"
+  },
+  {
+   "fieldname": "handover_date",
+   "fieldtype": "Date",
+   "label": "Handover Date",
+   "default": "Today",
+   "reqd": 1
+  },
+  {
+   "fieldname": "handover_tat_days",
+   "fieldtype": "Int",
+   "label": "Sales to Implementation TAT (Days)",
+   "read_only": 1,
+   "in_list_view": 1,
+   "description": "Turnaround Time in days from Deal Won Date to Handover Date"
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project",
+   "read_only": 1
+  },
+  {
+   "fieldname": "linked_sales_section",
+   "fieldtype": "Section Break",
+   "label": "Linked CRM & Sales"
+  },
+  {
+   "fieldname": "opportunity",
+   "fieldtype": "Link",
+   "label": "Opportunity",
+   "options": "Opportunity"
+  },
+  {
+   "fieldname": "column_break_t9sc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sales_order",
+   "fieldtype": "Link",
+   "label": "Sales Order",
+   "options": "Sales Order"
+  },
+  {
+   "fieldname": "commercials_scope_tab",
+   "fieldtype": "Tab Break",
+   "label": "Commercials & Scope"
+  },
+  {
+   "fieldname": "business_commercial_section",
+   "fieldtype": "Section Break",
+   "label": "Contract & Dates"
+  },
+  {
+   "fieldname": "contract_value",
+   "fieldtype": "Currency",
+   "label": "Contract Value",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "contract_start_date",
+   "fieldtype": "Date",
+   "label": "Contract Start Date",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "contract_end_date",
+   "fieldtype": "Date",
+   "label": "Contract End Date",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "column_break_mk6w",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "promised_go_live_date",
+   "fieldtype": "Date",
+   "label": "Go-Live Date Promised to Customer"
+  },
+  {
+   "fieldname": "signed_contract",
+   "fieldtype": "Attach",
+   "label": "Signed Contract",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "proposal_document",
+   "fieldtype": "Attach",
+   "label": "Proposal Document",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "scope_section",
+   "fieldtype": "Section Break",
+   "label": "Business Context & Scope"
+  },
+  {
+   "fieldname": "business_context_and_win_reasons",
+   "fieldtype": "Text Editor",
+   "label": "Business Context, Pain Points & Why We Won",
+   "description": "Why is the customer buying, what success looks like to them, and the key reasons we won the deal"
+  },
+  {
+   "fieldname": "scope_of_work",
+   "fieldtype": "Text Editor",
+   "label": "Scope of Work (Products, Customizations, Integrations, Exclusions)"
+  },
+  {
+   "fieldname": "special_commitments_discounts",
+   "fieldtype": "Text Editor",
+   "label": "Special Commitments / Discounts / Non-Standard SLAs Promised",
+   "permlevel": 1
+  },
+  {
+   "fieldname": "key_milestones_and_urgency",
+   "fieldtype": "Text Editor",
+   "label": "Key Milestones Committed / Reason for Urgency"
+  },
+  {
+   "fieldname": "stakeholders_risks_tab",
+   "fieldtype": "Tab Break",
+   "label": "Stakeholders & Risks"
+  },
+  {
+   "fieldname": "stakeholders",
+   "fieldtype": "Table",
+   "label": "Key Stakeholders (Customer Side)",
+   "options": "Handover Stakeholder"
+  },
+  {
+   "fieldname": "risks_and_red_flags",
+   "fieldtype": "Text Editor",
+   "label": "Risks & Red Flags",
+   "permlevel": 1,
+   "description": "Budget constraints, internal politics, competing priorities, prior vendor issues, etc."
+  },
+  {
+   "fieldname": "sales_process_notes",
+   "fieldtype": "Text Editor",
+   "label": "Competitors, Objections Handled, Selling Points, Demo Links"
+  },
+  {
+   "fieldname": "signoff_tab",
+   "fieldtype": "Tab Break",
+   "label": "Sign-Off"
+  },
+  {
+   "fieldname": "handover_meeting_date",
+   "fieldtype": "Date",
+   "label": "Handover Meeting Date"
+  },
+  {
+   "fieldname": "signoff_cols_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "sales_signoff_by",
+   "fieldtype": "Link",
+   "label": "Sales Sign-off By",
+   "options": "User"
+  },
+  {
+   "fieldname": "sales_signoff_date",
+   "fieldtype": "Date",
+   "label": "Sales Sign-off Date"
+  },
+  {
+   "fieldname": "column_break_jj68",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "implementation_signoff_by",
+   "fieldtype": "Link",
+   "label": "Implementation Sign-off By",
+   "options": "User"
+  },
+  {
+   "fieldname": "implementation_signoff_date",
+   "fieldtype": "Date",
+   "label": "Implementation Sign-off Date"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Sales Implementation Handover",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "istable": 0,
+ "links": [
+  {
+   "link_doctype": "Project",
+   "link_fieldname": "sales_implementation_handover"
+  }
+ ],
+ "modified": "2026-12-17 16:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "ERP Process Management",
+ "name": "Sales Implementation Handover",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales Manager",
+   "share": 0,
+   "write": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 0,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 0,
+   "role": "Sales User",
+   "share": 0,
+   "write": 1,
+   "submit": 1,
+   "cancel": 0,
+   "amend": 0
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Projects Manager",
+   "share": 0,
+   "write": 1,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 0,
+   "export": 0,
+   "permlevel": 1,
+   "print": 0,
+   "read": 1,
+   "report": 0,
+   "role": "System Manager",
+   "share": 0,
+   "write": 1,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 0,
+   "export": 0,
+   "permlevel": 1,
+   "print": 0,
+   "read": 1,
+   "report": 0,
+   "role": "Sales Manager",
+   "share": 0,
+   "write": 1,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 0,
+   "export": 0,
+   "permlevel": 1,
+   "print": 0,
+   "read": 1,
+   "report": 0,
+   "role": "Projects Manager",
+   "share": 0,
+   "write": 1,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "autoname": "naming_series:",
+ "naming_rule": "By \"Naming Series\" field",
+ "title_field": "project_title",
+ "search_fields": "customer,sales_owner,implementation_owner,status",
+ "default_print_format": "PMM Sales Implementation Handover"
+}

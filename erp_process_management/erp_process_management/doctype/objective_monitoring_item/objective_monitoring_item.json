@@ -1,0 +1,146 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-12-17 16:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "objective",
+  "target",
+  "actual",
+  "lower_is_better",
+  "achievement_percentage",
+  "result",
+  "rca_and_capa_section",
+  "root_cause",
+  "corrective_action",
+  "corrective_action_owner",
+  "corrective_due_date",
+  "corrective_status",
+  "preventive_actions_section",
+  "preventive_action",
+  "due_date",
+  "preventive_action_owner",
+  "preventive_status"
+ ],
+ "fields": [
+  {
+   "fieldname": "objective",
+   "fieldtype": "Link",
+   "label": "Objective",
+   "options": "Objective",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "target",
+   "fieldtype": "Float",
+   "label": "Target",
+   "fetch_from": "objective.target",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "actual",
+   "fieldtype": "Float",
+   "label": "Actual",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "lower_is_better",
+   "fieldtype": "Check",
+   "label": "Lower Is Better",
+   "fetch_from": "objective.lower_is_better",
+   "read_only": 1
+  },
+  {
+   "fieldname": "achievement_percentage",
+   "fieldtype": "Percent",
+   "label": "Achievement %",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "result",
+   "fieldtype": "Select",
+   "label": "Result",
+   "options": "Passed\nFailed",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "rca_and_capa_section",
+   "fieldtype": "Section Break",
+   "label": "RCA and CAPA"
+  },
+  {
+   "fieldname": "root_cause",
+   "fieldtype": "Small Text",
+   "label": "Root Cause"
+  },
+  {
+   "fieldname": "corrective_action",
+   "fieldtype": "Small Text",
+   "label": "Corrective Action"
+  },
+  {
+   "fieldname": "corrective_action_owner",
+   "fieldtype": "Link",
+   "label": "Corrective Action Owner",
+   "options": "User"
+  },
+  {
+   "fieldname": "corrective_due_date",
+   "fieldtype": "Date",
+   "label": "Corrective Due Date"
+  },
+  {
+   "fieldname": "corrective_status",
+   "fieldtype": "Select",
+   "label": "Corrective Status",
+   "options": "\nOpen\nOn Hold\nIn Progress\nClosed"
+  },
+  {
+   "fieldname": "preventive_actions_section",
+   "fieldtype": "Section Break",
+   "label": "Preventive Actions"
+  },
+  {
+   "fieldname": "preventive_action",
+   "fieldtype": "Small Text",
+   "label": "Preventive Action"
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "label": "Due Date"
+  },
+  {
+   "fieldname": "preventive_action_owner",
+   "fieldtype": "Link",
+   "label": "Preventive Action Owner",
+   "options": "User"
+  },
+  {
+   "fieldname": "preventive_status",
+   "fieldtype": "Select",
+   "label": "Preventive Status",
+   "options": "\nOpen\nOn Hold\nIn Progress\nClosed"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-17 16:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "ERP Process Management",
+ "name": "Objective Monitoring Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 0
+}

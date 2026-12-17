@@ -1,0 +1,169 @@
+{
+ "charts": [],
+ "content": "[{\"id\": \"pmm_hdr_1\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>ERP Process Management (PMM)</b></span>\", \"col\": 12}}, {\"id\": \"pmm_sc_1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Sales Implementation Handover\", \"col\": 4}}, {\"id\": \"pmm_sc_2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Periodic Project Updates\", \"col\": 4}}, {\"id\": \"pmm_sc_3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Training Sign Off\", \"col\": 4}}, {\"id\": \"pmm_sc_4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"UAT Sign Off\", \"col\": 4}}, {\"id\": \"pmm_sc_5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Go Live Sign Off\", \"col\": 4}}, {\"id\": \"pmm_sc_6\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Handover To Support\", \"col\": 4}}, {\"id\": \"pmm_sp_1\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"pmm_card_1\", \"type\": \"card\", \"data\": {\"card_name\": \"1. Team Readiness & Objectives\", \"col\": 4}}, {\"id\": \"pmm_card_2\", \"type\": \"card\", \"data\": {\"card_name\": \"2. Sales & Handover\", \"col\": 4}}, {\"id\": \"pmm_card_3\", \"type\": \"card\", \"data\": {\"card_name\": \"3. Delivery, Sign-Offs & Support\", \"col\": 4}}]",
+ "creation": "2026-12-17 16:00:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "quality",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "ERP Process Management",
+ "links": [
+  {
+   "type": "Card Break",
+   "label": "1. Team Readiness & Objectives"
+  },
+  {
+   "type": "Link",
+   "label": "Consultant Readiness",
+   "link_type": "DocType",
+   "link_to": "Consultant Readiness"
+  },
+  {
+   "type": "Link",
+   "label": "Support Agent Readiness",
+   "link_type": "DocType",
+   "link_to": "Support Agent Readiness"
+  },
+  {
+   "type": "Link",
+   "label": "Objective",
+   "link_type": "DocType",
+   "link_to": "Objective",
+   "onboard": 1
+  },
+  {
+   "type": "Link",
+   "label": "Objective Monitoring",
+   "link_type": "DocType",
+   "link_to": "Objective Monitoring"
+  },
+  {
+   "type": "Card Break",
+   "label": "2. Sales & Handover"
+  },
+  {
+   "type": "Link",
+   "label": "Sales Demo Feedback",
+   "link_type": "DocType",
+   "link_to": "Sales Demo Feedback"
+  },
+  {
+   "type": "Link",
+   "label": "Sales Cycle Feedback",
+   "link_type": "DocType",
+   "link_to": "Sales Cycle Feedback"
+  },
+  {
+   "type": "Link",
+   "label": "Sales Implementation Handover",
+   "link_type": "DocType",
+   "link_to": "Sales Implementation Handover",
+   "onboard": 1
+  },
+  {
+   "type": "Card Break",
+   "label": "3. Delivery, Sign-Offs & Support"
+  },
+  {
+   "type": "Link",
+   "label": "Implementation Module",
+   "link_type": "DocType",
+   "link_to": "Implementation Module"
+  },
+  {
+   "type": "Link",
+   "label": "Periodic Project Updates",
+   "link_type": "DocType",
+   "link_to": "Periodic Project Updates"
+  },
+  {
+   "type": "Link",
+   "label": "Minutes of Meeting",
+   "link_type": "DocType",
+   "link_to": "Minutes of Meeting"
+  },
+  {
+   "type": "Link",
+   "label": "Project Feedback",
+   "link_type": "DocType",
+   "link_to": "Project Feedback"
+  },
+  {
+   "type": "Link",
+   "label": "Training Sign Off",
+   "link_type": "DocType",
+   "link_to": "Training Sign Off"
+  },
+  {
+   "type": "Link",
+   "label": "UAT Sign Off",
+   "link_type": "DocType",
+   "link_to": "UAT Sign Off"
+  },
+  {
+   "type": "Link",
+   "label": "Go Live Sign Off",
+   "link_type": "DocType",
+   "link_to": "Go Live Sign Off"
+  },
+  {
+   "type": "Link",
+   "label": "Handover To Support",
+   "link_type": "DocType",
+   "link_to": "Handover To Support"
+  }
+ ],
+ "modified": "2026-12-17 16:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "ERP Process Management",
+ "name": "ERP Process Management",
+ "number_cards": [],
+ "owner": "Administrator",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 50.0,
+ "shortcuts": [
+  {
+   "type": "DocType",
+   "label": "Sales Implementation Handover",
+   "link_to": "Sales Implementation Handover",
+   "color": "Blue"
+  },
+  {
+   "type": "DocType",
+   "label": "Periodic Project Updates",
+   "link_to": "Periodic Project Updates",
+   "color": "Orange"
+  },
+  {
+   "type": "DocType",
+   "label": "Training Sign Off",
+   "link_to": "Training Sign Off",
+   "color": "Yellow"
+  },
+  {
+   "type": "DocType",
+   "label": "UAT Sign Off",
+   "link_to": "UAT Sign Off",
+   "color": "Pink"
+  },
+  {
+   "type": "DocType",
+   "label": "Go Live Sign Off",
+   "link_to": "Go Live Sign Off",
+   "color": "Purple"
+  },
+  {
+   "type": "DocType",
+   "label": "Handover To Support",
+   "link_to": "Handover To Support",
+   "color": "Cyan"
+  }
+ ],
+ "title": "ERP Process Management"
+}

@@ -1,0 +1,72 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-12-17 16:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "deliverable_name",
+  "module",
+  "is_customisation",
+  "status",
+  "acceptance_status",
+  "brief_description"
+ ],
+ "fields": [
+  {
+   "fieldname": "deliverable_name",
+   "fieldtype": "Data",
+   "label": "Deliverable Name",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "module",
+   "fieldtype": "Link",
+   "label": "Module",
+   "options": "Module Def",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "is_customisation",
+   "fieldtype": "Check",
+   "label": "Is Customisation",
+   "default": "0",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "\nCompleted\nPending\nWIP\nCancelled\nScrapped\nOn Hold",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "acceptance_status",
+   "fieldtype": "Select",
+   "label": "Acceptance Status",
+   "options": "\nReceived Sign Off\nAwaiting Sign Off",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "brief_description",
+   "fieldtype": "Small Text",
+   "label": "Brief Description"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-17 16:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "ERP Process Management",
+ "name": "Project Deliverables",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 0
+}

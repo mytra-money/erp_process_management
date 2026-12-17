@@ -1,0 +1,194 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-12-17 16:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "training_tab",
+  "project_name",
+  "phase",
+  "project_manager",
+  "column_break_4",
+  "customer",
+  "customer_project_champion",
+  "customer_champion_email",
+  "training_details_section",
+  "training_details",
+  "additional_details",
+  "signatures_tab",
+  "project_managers_signature",
+  "project_managers_signature_date",
+  "column_break_16",
+  "client_signature",
+  "client_signature_date"
+ ],
+ "fields": [
+  {
+   "fieldname": "training_tab",
+   "fieldtype": "Tab Break",
+   "label": "Training Sessions"
+  },
+  {
+   "fieldname": "project_name",
+   "fieldtype": "Link",
+   "label": "Project Name",
+   "options": "Project",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "phase",
+   "fieldtype": "Data",
+   "label": "Phase / Milestone",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "project_manager",
+   "fieldtype": "Data",
+   "label": "Project Manager",
+   "fetch_from": "project_name.project_manager",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Data",
+   "label": "Customer",
+   "fetch_from": "project_name.customer",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "customer_project_champion",
+   "fieldtype": "Data",
+   "label": "Customer Project Champion",
+   "fetch_from": "project_name.customer_project_champion",
+   "read_only": 1
+  },
+  {
+   "fieldname": "customer_champion_email",
+   "fieldtype": "Data",
+   "label": "Customer Champion Email",
+   "fetch_from": "project_name.customer_champion_email"
+  },
+  {
+   "fieldname": "training_details_section",
+   "fieldtype": "Section Break",
+   "label": "Sessions & Notes"
+  },
+  {
+   "fieldname": "training_details",
+   "fieldtype": "Table",
+   "label": "Training Details",
+   "options": "Training Details"
+  },
+  {
+   "fieldname": "additional_details",
+   "fieldtype": "Text Editor",
+   "label": "Additional Details"
+  },
+  {
+   "fieldname": "signatures_tab",
+   "fieldtype": "Tab Break",
+   "label": "Signatures"
+  },
+  {
+   "fieldname": "project_managers_signature",
+   "fieldtype": "Attach Image",
+   "label": "Project Manager's Signature"
+  },
+  {
+   "fieldname": "project_managers_signature_date",
+   "fieldtype": "Date",
+   "label": "Project Manager Signature Date"
+  },
+  {
+   "fieldname": "column_break_16",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "client_signature",
+   "fieldtype": "Attach Image",
+   "label": "Client Signature"
+  },
+  {
+   "fieldname": "client_signature_date",
+   "fieldtype": "Date",
+   "label": "Client Signature Date"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 0,
+ "istable": 0,
+ "links": [],
+ "modified": "2026-12-17 16:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "ERP Process Management",
+ "name": "Training Sign Off",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Projects Manager",
+   "share": 0,
+   "write": 1,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 0,
+   "permlevel": 0,
+   "print": 1,
+   "read": 1,
+   "report": 0,
+   "role": "Projects User",
+   "share": 0,
+   "write": 1,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "autoname": "TR-SIGN-.####",
+ "naming_rule": "Expression",
+ "title_field": "customer",
+ "default_print_format": "PMM Training Sign Off"
+}

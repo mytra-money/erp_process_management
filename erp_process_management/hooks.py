@@ -8,18 +8,21 @@ app_license = "mit"
 # Apps
 # ------------------
 
-# required_apps = []
+required_apps = ["erpnext"]
+
+fixtures = [
+	{"dt": "Custom Field", "filters": [["module", "=", "ERP Process Management"]]},
+]
 
 # Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "erp_process_management",
-# 		"logo": "/assets/erp_process_management/logo.png",
-# 		"title": "ERP Process Management",
-# 		"route": "/erp_process_management",
-# 		"has_permission": "erp_process_management.api.permission.has_app_permission",
-# 	}
-# ]
+add_to_apps_screen = [
+	{
+		"name": "erp_process_management",
+		"logo": "/assets/frappe/images/frappe-framework-logo.svg",
+		"title": "ERP Process Management",
+		"route": "/app/erp-process-management",
+	}
+]
 
 # The dock, the rail down the left of the desk, is a document rather than a hook. Author it in
 # Manage Dock on a developer-mode site and press Export to App, and it is written to
@@ -211,9 +214,9 @@ app_license = "mit"
 # each overriding function accepts a `data` argument;
 # generated from the base implementation of the doctype dashboard,
 # along with any modifications made in other Frappe apps
-# override_doctype_dashboards = {
-# 	"Task": "erp_process_management.task.get_dashboard_data"
-# }
+override_doctype_dashboards = {
+	"Project": "erp_process_management.overrides.project_dashboard.get_data"
+}
 
 # exempt linked doctypes from being automatically cancelled
 #

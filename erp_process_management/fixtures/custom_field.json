@@ -1,0 +1,76 @@
+[
+ {
+  "doctype": "Custom Field",
+  "dt": "Project",
+  "name": "Project-pmm_section",
+  "module": "ERP Process Management",
+  "fieldname": "pmm_section",
+  "label": "PMM Details",
+  "fieldtype": "Tab Break",
+  "insert_after": "notes"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Project",
+  "name": "Project-sales_implementation_handover",
+  "module": "ERP Process Management",
+  "fieldname": "sales_implementation_handover",
+  "label": "Sales Implementation Handover",
+  "fieldtype": "Link",
+  "options": "Sales Implementation Handover",
+  "insert_after": "pmm_section",
+  "read_only": 1
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Project",
+  "name": "Project-project_manager",
+  "module": "ERP Process Management",
+  "fieldname": "project_manager",
+  "label": "Project Manager",
+  "fieldtype": "Link",
+  "options": "User",
+  "insert_after": "sales_implementation_handover"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Project",
+  "name": "Project-pmm_col_break",
+  "module": "ERP Process Management",
+  "fieldname": "pmm_col_break",
+  "label": "",
+  "fieldtype": "Column Break",
+  "insert_after": "project_manager"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Project",
+  "name": "Project-customer_project_champion",
+  "module": "ERP Process Management",
+  "fieldname": "customer_project_champion",
+  "label": "Customer Project Champion",
+  "fieldtype": "Data",
+  "insert_after": "pmm_col_break"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Project",
+  "name": "Project-customer_champion_email",
+  "module": "ERP Process Management",
+  "fieldname": "customer_champion_email",
+  "label": "Customer Champion Email",
+  "fieldtype": "Data",
+  "options": "Email",
+  "insert_after": "customer_project_champion"
+ },
+ {
+  "doctype": "Custom Field",
+  "dt": "Project",
+  "name": "Project-project_status_summary",
+  "module": "ERP Process Management",
+  "fieldname": "project_status_summary",
+  "label": "Project Status Summary",
+  "fieldtype": "Small Text",
+  "insert_after": "customer_champion_email"
+ }
+]
