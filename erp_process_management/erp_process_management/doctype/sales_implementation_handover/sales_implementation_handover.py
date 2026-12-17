@@ -10,6 +10,9 @@ class SalesImplementationHandover(Document):
 			if getdate(self.handover_date) < getdate(self.deal_won_date):
 				frappe.throw(_("Handover Date cannot be before Deal Won Date."))
 			self.handover_tat_days = date_diff(self.handover_date, self.deal_won_date)
+		if self.contract_start_date and self.contract_end_date:
+			if getdate(self.contract_end_date) < getdate(self.contract_start_date):
+				frappe.throw(_("Contract End Date cannot be before Contract Start Date."))
 
 
 @frappe.whitelist()

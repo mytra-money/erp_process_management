@@ -15,11 +15,11 @@ frappe.ui.form.on("Go Live Sign Off", {
 			});
 		}
 	},
-	project_name(frm) {
-		if (!frm.doc.project_name) return;
+	project(frm) {
+		if (!frm.doc.project) return;
 		if (!frm.doc.uat_sign_off) {
 			frappe.db.get_list("UAT Sign Off", {
-				filters: { project: frm.doc.project_name },
+				filters: { project: frm.doc.project },
 				fields: ["name"],
 				order_by: "creation desc",
 				limit: 1,
@@ -29,7 +29,7 @@ frappe.ui.form.on("Go Live Sign Off", {
 		}
 		if (!frm.doc.training_sign_off) {
 			frappe.db.get_list("Training Sign Off", {
-				filters: { project_name: frm.doc.project_name },
+				filters: { project: frm.doc.project },
 				fields: ["name"],
 				order_by: "creation desc",
 				limit: 1,

@@ -23,19 +23,20 @@ def get_project_handover_defaults(project: str) -> dict:
 		for st in handover.stakeholders or []:
 			stakeholders.append(
 				{
+					"contact": st.contact,
 					"party_type": "Customer",
 					"party_name": handover.customer,
 					"individuals_involved": st.stakeholder_name,
 					"role": st.project_role or st.designation,
-					"contact_details": st.email or st.phone or "",
+					"contact_details": " / ".join(filter(None, [st.email, st.phone])),
 				}
 			)
 
 	sign_offs = []
 	for dt, proj_field, date_field in (
-		("Training Sign Off", "project_name", "client_signature_date"),
+		("Training Sign Off", "project", "client_signature_date"),
 		("UAT Sign Off", "project", "client_signature_date"),
-		("Go Live Sign Off", "project_name", "go_live_announced_on"),
+		("Go Live Sign Off", "project", "go_live_announced_on"),
 	):
 		rows = frappe.get_all(
 			dt,
@@ -54,7 +55,7 @@ def get_project_handover_defaults(project: str) -> dict:
 
 	latest_go_live = frappe.db.get_value(
 		"Go Live Sign Off",
-		{"project_name": project},
+		{"project": project},
 		"go_live_announced_on",
 		order_by="creation desc",
 	)

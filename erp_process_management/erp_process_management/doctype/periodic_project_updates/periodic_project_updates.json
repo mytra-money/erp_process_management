@@ -6,6 +6,7 @@
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
+  "overview_tab",
   "project",
   "project_manager",
   "customer_project_champion",
@@ -20,16 +21,22 @@
   "overdue_tasks_count",
   "column_break_tm2",
   "overdue_tasks_percentage",
-  "section_break_li1r",
+  "activities_tab",
+  "section_completed",
   "completed_activities",
-  "column_break_vekn",
+  "section_ongoing",
   "ongoing_activities",
-  "section_break_3a85",
+  "section_next_steps",
   "next_steps",
-  "column_break_fqw2",
+  "section_bottlenecks",
   "bottlenecks"
  ],
  "fields": [
+  {
+   "fieldname": "overview_tab",
+   "fieldtype": "Tab Break",
+   "label": "Overview"
+  },
   {
    "fieldname": "project",
    "fieldtype": "Link",
@@ -57,7 +64,7 @@
   },
   {
    "fieldname": "percent_completed",
-   "fieldtype": "Data",
+   "fieldtype": "Percent",
    "label": "% Completed",
    "fetch_from": "project.percent_complete",
    "read_only": 1
@@ -118,9 +125,14 @@
    "read_only": 1
   },
   {
-   "fieldname": "section_break_li1r",
+   "fieldname": "activities_tab",
+   "fieldtype": "Tab Break",
+   "label": "Activities & Plan"
+  },
+  {
+   "fieldname": "section_completed",
    "fieldtype": "Section Break",
-   "label": "Activities"
+   "label": "Completed Activities"
   },
   {
    "fieldname": "completed_activities",
@@ -128,8 +140,9 @@
    "label": "Completed Activities"
   },
   {
-   "fieldname": "column_break_vekn",
-   "fieldtype": "Column Break"
+   "fieldname": "section_ongoing",
+   "fieldtype": "Section Break",
+   "label": "Ongoing Activities"
   },
   {
    "fieldname": "ongoing_activities",
@@ -137,9 +150,9 @@
    "label": "Ongoing Activities"
   },
   {
-   "fieldname": "section_break_3a85",
+   "fieldname": "section_next_steps",
    "fieldtype": "Section Break",
-   "label": "Plan & Blockers"
+   "label": "Next Steps"
   },
   {
    "fieldname": "next_steps",
@@ -147,8 +160,9 @@
    "label": "Next Steps"
   },
   {
-   "fieldname": "column_break_fqw2",
-   "fieldtype": "Column Break"
+   "fieldname": "section_bottlenecks",
+   "fieldtype": "Section Break",
+   "label": "Bottlenecks"
   },
   {
    "fieldname": "bottlenecks",
@@ -160,7 +174,7 @@
  "is_submittable": 0,
  "istable": 0,
  "links": [],
- "modified": "2026-12-17 16:00:00.000000",
+ "modified": "2026-12-17 18:20:00.000000",
  "modified_by": "Administrator",
  "module": "ERP Process Management",
  "name": "Periodic Project Updates",

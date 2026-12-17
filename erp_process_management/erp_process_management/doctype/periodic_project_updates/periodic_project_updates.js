@@ -11,6 +11,9 @@ frappe.ui.form.on("Periodic Project Updates", {
 							frm.set_value("overdue_tasks_count", r.message.overdue_tasks_count);
 							frm.set_value("overdue_tasks_percentage", r.message.overdue_tasks_percentage);
 							frm.set_value("overall_health", r.message.suggested_health);
+							if (!frm.doc.percent_completed && r.message.percent_completed !== undefined) {
+								frm.set_value("percent_completed", r.message.percent_completed);
+							}
 						}
 					},
 				});
@@ -28,6 +31,9 @@ frappe.ui.form.on("Periodic Project Updates", {
 					frm.set_value("overdue_tasks_count", r.message.overdue_tasks_count);
 					frm.set_value("overdue_tasks_percentage", r.message.overdue_tasks_percentage);
 					frm.set_value("overall_health", r.message.suggested_health);
+					if (!frm.doc.percent_completed && r.message.percent_completed !== undefined) {
+						frm.set_value("percent_completed", r.message.percent_completed);
+					}
 				}
 			},
 		});

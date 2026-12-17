@@ -32,3 +32,27 @@ frappe.ui.form.on("Sales Implementation Handover", {
 		}
 	},
 });
+
+frappe.ui.form.on("Handover Stakeholder", {
+	contact(frm, cdt, cdn) {
+		const row = locals[cdt][cdn];
+		if (!row.contact) return;
+
+		frappe.db.get_value("Contact", row.contact, ["full_name", "designation", "email_id", "phone", "mobile_no"], (r) => {
+			if (!r) return;
+			if (!row.stakeholder_name && r.full_name) {
+				frappe.model.set_value(cdt, cdn, "stakeholder_name", r.full_name);
+			}
+			if (!row.designation && r.designation) {
+				frappe.model.set_value(cdt, cdn, "designation", r.designation);
+			}
+			if (r.email_id) {
+				frappe.model.set_value(cdt, cdn, "email", r.email_id);
+			}
+			const phone = r.phone || r.mobile_no;
+			if (phone) {
+				frappe.model.set_value(cdt, cdn, "phone", phone);
+			}
+		});
+	},
+});

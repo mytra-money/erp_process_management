@@ -6,13 +6,15 @@
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
+  "overview_tab",
   "project_view_section",
   "lead",
   "feedback_date",
+  "col_overview",
   "sales_representative",
-  "project_specific_feedback_section",
   "overall_satisfaction",
   "rca_required",
+  "checklist_tab",
   "what_influenced_your_decision_the_most_section",
   "price",
   "features",
@@ -26,13 +28,20 @@
   "understanding_requirements",
   "communication_quality",
   "project_demonstration",
+  "col_better_2",
   "pricing_and_proposal",
   "available_documentation",
+  "feedback_tab",
   "your_feedback_section",
   "additional_feedback",
   "rca_notes"
  ],
  "fields": [
+  {
+   "fieldname": "overview_tab",
+   "fieldtype": "Tab Break",
+   "label": "Overview"
+  },
   {
    "fieldname": "project_view_section",
    "fieldtype": "Section Break",
@@ -52,16 +61,15 @@
    "in_list_view": 1
   },
   {
+   "fieldname": "col_overview",
+   "fieldtype": "Column Break"
+  },
+  {
    "fieldname": "sales_representative",
    "fieldtype": "Data",
    "label": "Sales Representative",
    "in_list_view": 1,
    "in_standard_filter": 1
-  },
-  {
-   "fieldname": "project_specific_feedback_section",
-   "fieldtype": "Section Break",
-   "label": "Feedback"
   },
   {
    "fieldname": "overall_satisfaction",
@@ -75,6 +83,11 @@
    "fieldtype": "Check",
    "label": "RCA Required",
    "read_only": 1
+  },
+  {
+   "fieldname": "checklist_tab",
+   "fieldtype": "Tab Break",
+   "label": "Evaluation"
   },
   {
    "fieldname": "what_influenced_your_decision_the_most_section",
@@ -151,6 +164,10 @@
    "default": "0"
   },
   {
+   "fieldname": "col_better_2",
+   "fieldtype": "Column Break"
+  },
+  {
    "fieldname": "pricing_and_proposal",
    "fieldtype": "Check",
    "label": "Pricing and proposal",
@@ -161,6 +178,11 @@
    "fieldtype": "Check",
    "label": "Available documentation",
    "default": "0"
+  },
+  {
+   "fieldname": "feedback_tab",
+   "fieldtype": "Tab Break",
+   "label": "Feedback & RCA"
   },
   {
    "fieldname": "your_feedback_section",
@@ -184,7 +206,7 @@
  "is_submittable": 0,
  "istable": 0,
  "links": [],
- "modified": "2026-12-17 16:00:00.000000",
+ "modified": "2026-12-17 18:20:00.000000",
  "modified_by": "Administrator",
  "module": "ERP Process Management",
  "name": "Sales Cycle Feedback",
@@ -309,5 +331,6 @@
  "states": [],
  "track_changes": 1,
  "autoname": "SCFBK-.#####",
- "naming_rule": "Expression"
+ "naming_rule": "Expression",
+ "title_field": "lead"
 }

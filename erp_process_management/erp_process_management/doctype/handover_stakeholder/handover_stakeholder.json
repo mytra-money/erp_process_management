@@ -6,6 +6,7 @@
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
+  "contact",
   "stakeholder_name",
   "designation",
   "project_role",
@@ -13,6 +14,13 @@
   "phone"
  ],
  "fields": [
+  {
+   "fieldname": "contact",
+   "fieldtype": "Link",
+   "label": "Contact",
+   "options": "Contact",
+   "in_list_view": 1
+  },
   {
    "fieldname": "stakeholder_name",
    "fieldtype": "Data",
@@ -38,13 +46,15 @@
    "fieldtype": "Data",
    "label": "Email",
    "options": "Email",
+   "fetch_from": "contact.email_id",
    "in_list_view": 1
   },
   {
    "fieldname": "phone",
    "fieldtype": "Data",
    "label": "Phone",
-   "options": "Phone"
+   "options": "Phone",
+   "fetch_from": "contact.phone"
   }
  ],
  "index_web_pages_for_search": 1,

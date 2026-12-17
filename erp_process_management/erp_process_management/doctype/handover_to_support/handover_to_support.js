@@ -38,3 +38,24 @@ frappe.ui.form.on("Handover To Support", {
 		}
 	},
 });
+
+frappe.ui.form.on("Stakeholders", {
+	contact(frm, cdt, cdn) {
+		const row = locals[cdt][cdn];
+		if (!row.contact) return;
+
+		frappe.db.get_value("Contact", row.contact, ["full_name", "designation", "email_id", "phone", "mobile_no"], (r) => {
+			if (!r) return;
+			if (!row.individuals_involved && r.full_name) {
+				frappe.model.set_value(cdt, cdn, "individuals_involved", r.full_name);
+			}
+			if (!row.role && r.designation) {
+				frappe.model.set_value(cdt, cdn, "role", r.designation);
+			}
+			const contact_details = [r.email_id, r.phone || r.mobile_no].filter(Boolean).join(" / ");
+			if (contact_details) {
+				frappe.model.set_value(cdt, cdn, "contact_details", contact_details);
+			}
+		});
+	},
+});

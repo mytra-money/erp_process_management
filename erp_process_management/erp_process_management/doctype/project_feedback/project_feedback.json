@@ -6,23 +6,31 @@
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
+  "overview_tab",
   "project_view_section",
   "project",
   "feedback_date",
   "column_break_imrq",
   "overall_satisfaction",
   "rca_required",
+  "ratings_tab",
   "project_specific_feedback_section",
   "requirement_understanding_rating",
   "solutioning_rating",
   "column_break_ylgw",
   "training_effectiveness_rating",
   "golive_support",
+  "feedback_tab",
   "your_feedback_section",
   "additional_feedback",
   "rca_notes"
  ],
  "fields": [
+  {
+   "fieldname": "overview_tab",
+   "fieldtype": "Tab Break",
+   "label": "Overview"
+  },
   {
    "fieldname": "project_view_section",
    "fieldtype": "Section Break",
@@ -61,6 +69,11 @@
    "read_only": 1
   },
   {
+   "fieldname": "ratings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Ratings"
+  },
+  {
    "fieldname": "project_specific_feedback_section",
    "fieldtype": "Section Break",
    "label": "Specific Feedback"
@@ -90,6 +103,11 @@
    "label": "GoLive Support"
   },
   {
+   "fieldname": "feedback_tab",
+   "fieldtype": "Tab Break",
+   "label": "Feedback & RCA"
+  },
+  {
    "fieldname": "your_feedback_section",
    "fieldtype": "Section Break",
    "label": "Anything Else?"
@@ -111,7 +129,7 @@
  "is_submittable": 0,
  "istable": 0,
  "links": [],
- "modified": "2026-12-17 16:00:00.000000",
+ "modified": "2026-12-17 18:20:00.000000",
  "modified_by": "Administrator",
  "module": "ERP Process Management",
  "name": "Project Feedback",
@@ -204,5 +222,6 @@
  "states": [],
  "track_changes": 1,
  "autoname": "PFD-.#####",
- "naming_rule": "Expression"
+ "naming_rule": "Expression",
+ "title_field": "project"
 }
