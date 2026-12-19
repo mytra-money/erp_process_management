@@ -12,7 +12,6 @@ required_apps = ["erpnext"]
 
 fixtures = [
 	{"dt": "Custom Field", "filters": [["module", "=", "ERP Process Management"]]},
-	{"dt": "Print Format", "filters": [["module", "=", "ERP Process Management"]]},
 ]
 
 # Each item in the list will be shown as an app in the apps page
