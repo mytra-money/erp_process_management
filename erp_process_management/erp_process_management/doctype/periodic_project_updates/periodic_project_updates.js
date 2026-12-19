@@ -17,7 +17,49 @@ frappe.ui.form.on("Periodic Project Updates", {
 						}
 					},
 				});
-			});
+			}, __("Fetch"));
+
+			frm.add_custom_button(__("Fetch Activities from Tasks"), () => {
+				const run_fetch = () => {
+					frappe.call({
+						method: "erp_process_management.erp_process_management.doctype.periodic_project_updates.periodic_project_updates.get_project_task_tables",
+						args: {
+							project: frm.doc.project,
+							update_on: frm.doc.update_on || null,
+							reporting_till: frm.doc.reporting_till || null,
+						},
+						callback(r) {
+							if (!r.message) return;
+							frm.set_value("completed_activities", r.message.completed_activities);
+							frm.set_value("ongoing_activities", r.message.ongoing_activities);
+							frm.set_value("next_steps", r.message.next_steps);
+							frm.set_value("bottlenecks", r.message.bottlenecks);
+							const c = r.message.counts || {};
+							frappe.show_alert({
+								message: __(
+									"Updated tables — Completed: {0}, Ongoing: {1}, Next Steps: {2}, Bottlenecks: {3}",
+									[c.completed || 0, c.ongoing || 0, c.next_steps || 0, c.bottlenecks || 0]
+								),
+								indicator: "green",
+							});
+						},
+					});
+				};
+
+				const hasContent =
+					frm.doc.completed_activities ||
+					frm.doc.ongoing_activities ||
+					frm.doc.next_steps ||
+					frm.doc.bottlenecks;
+				if (hasContent) {
+					frappe.confirm(
+						__("This will replace the existing text in Completed Activities, Ongoing Activities, Next Steps, and Bottlenecks. Continue?"),
+						run_fetch
+					);
+				} else {
+					run_fetch();
+				}
+			}, __("Fetch"));
 		}
 	},
 	project(frm) {
